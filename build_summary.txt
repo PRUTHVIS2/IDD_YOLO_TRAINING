@@ -1,0 +1,6 @@
+Found 41857 annotation files
+positives (with auto): 14393 | negatives kept: 7196 | xml without image: 0
+train images: 17449 | val images: 4140
+boxes per class: {'person': 135013, 'bicycle': 1933, 'motorcycle': 74374, 'auto_rickshaw': 32280, 'car': 64338, 'bus': 12209, 'truck': 18822}
+Wrote g:\downloads\idd-detection\idd_yolo\data.yaml
+Train with: yolo detect train data=g:\downloads\idd-detection\idd_yolo\data.yaml model=yolo11s.pt imgsz=640 epochs=80
